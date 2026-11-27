@@ -1,0 +1,72 @@
+/* Cuan dengan AI — Digipus-ai | palet: navy #14263d, biru soft #8fb4d9 */
+:root{
+  --navy:#14263d; --navy2:#1d3557; --soft:#8fb4d9; --softbg:#eaf2fa;
+  --ink:#1c2733; --muted:#5b6b7c; --line:#dbe6f0; --bg:#ffffff;
+  --green:#15803d; --amber:#b45309; --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--navy2)}
+img{max-width:100%}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+header.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20}
+header.top .wrap{display:flex;align-items:center;gap:14px;padding:10px 18px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:19px;color:#fff;text-decoration:none;letter-spacing:.2px}
+.brand span{color:var(--soft)}
+nav.main{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav.main a{color:#dbeafe;text-decoration:none;font-size:15px;padding:7px 10px;border-radius:8px}
+nav.main a:hover{background:rgba(255,255,255,.12);color:#fff}
+nav.main a.aktif{background:rgba(255,255,255,.16);color:#fff}
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 60%,#2a5a8a 100%);color:#fff;padding:52px 0 46px}
+.hero h1{font-size:clamp(28px,6vw,44px);line-height:1.2;margin:0 0 14px}
+.hero p.lead{font-size:18px;color:#dbeafe;max-width:640px;margin:0 0 22px}
+.btn{display:inline-block;background:var(--soft);color:var(--navy);font-weight:700;text-decoration:none;padding:12px 22px;border-radius:10px;margin:4px 8px 4px 0}
+.btn:hover{background:#bcd6ee}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.btn.wa{background:#25d366;color:#fff}
+section{padding:38px 0}
+h2{font-size:26px;color:var(--navy);margin:0 0 10px;line-height:1.3}
+h3{font-size:20px;color:var(--navy);margin:26px 0 8px}
+p{margin:0 0 14px}
+.muted{color:var(--muted)}
+.kecil{font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:18px}
+.card{border:1px solid var(--line);border-radius:var(--radius);padding:18px;background:#fff}
+.card h3{margin-top:0}
+.card a.t{font-weight:700;color:var(--navy);text-decoration:none;font-size:18px}
+.card a.t:hover{text-decoration:underline}
+.tag{display:inline-block;font-size:12px;font-weight:700;background:var(--softbg);color:var(--navy);border-radius:20px;padding:3px 10px;margin:0 4px 6px 0}
+.tag.gratis{background:#dcfce7;color:var(--green)}
+.tag.freemium{background:#fef3c7;color:var(--amber)}
+.langkah{background:var(--softbg);border-left:5px solid var(--soft);border-radius:0 12px 12px 0;padding:14px 18px;margin:16px 0}
+.langkah b{color:var(--navy)}
+ol.langkah-list{padding-left:22px}
+ol.langkah-list li{margin-bottom:12px}
+ol.langkah-list li b{color:var(--navy)}
+.peringatan{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:14px 18px;margin:18px 0}
+.peringatan b{color:var(--amber)}
+.iklan{border:2px dashed #9db8d2;border-radius:12px;background:#f4f8fc;color:var(--muted);text-align:center;padding:26px 14px;margin:26px 0;font-size:14px}
+.iklan b{display:block;color:var(--navy);font-size:15px;margin-bottom:4px}
+.toko-cta{background:var(--navy);color:#fff;border-radius:var(--radius);padding:26px 22px;text-align:center;margin:26px 0}
+.toko-cta h2{color:#fff}
+.toko-cta p{color:#dbeafe}
+.toko-cta .btn{margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:14px 0;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top;min-width:110px}
+th{background:var(--softbg);color:var(--navy)}
+.breadcrumb{font-size:14px;color:var(--muted);margin:18px 0 0}
+.breadcrumb a{color:var(--muted)}
+footer{background:var(--navy);color:#cbd5e1;padding:30px 0 36px;margin-top:20px;font-size:14px}
+footer a{color:#fff}
+footer .wrap p{margin:0 0 8px}
+.toc{background:var(--softbg);border-radius:12px;padding:16px 20px;margin:18px 0}
+.toc b{color:var(--navy)}
+.toc ol{margin:8px 0 0;padding-left:22px}
+@media (max-width:560px){
+  body{font-size:16px}
+  section{padding:28px 0}
+  .hero{padding:38px 0 34px}
+  nav.main a{font-size:14px;padding:6px 8px}
+  table{font-size:14px}
+}
